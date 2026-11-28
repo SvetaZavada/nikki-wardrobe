@@ -1944,14 +1944,22 @@
         "independent: score table not detected",
         "fandom: HTTPError HTTP Error 403: Forbidden"
       ]
+    },
+    "1020740260": {
+      "title": "Gilded Past",
+      "status": "not_found_or_unparsed",
+      "details": [
+        "independent: score table not detected",
+        "fandom: HTTPError HTTP Error 403: Forbidden"
+      ]
     }
   },
   "gameVersion": "3.0.1",
   "totalCatalogEntries": 2344,
-  "matchedEntries": 1077,
-  "unattempted": 1024,
-  "lastRunUTC": "2026-11-28T11:48:15.647779+00:00",
+  "matchedEntries": 1196,
+  "unattempted": 904,
+  "lastRunUTC": "2026-11-28T22:13:06.138890+00:00",
   "summary": {
-    "not_found_or_unparsed": 243
+    "not_found_or_unparsed": 244
   }
 }
