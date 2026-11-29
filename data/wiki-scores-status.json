@@ -1956,9 +1956,9 @@
   },
   "gameVersion": "3.0.1",
   "totalCatalogEntries": 2344,
-  "matchedEntries": 1196,
-  "unattempted": 904,
-  "lastRunUTC": "2026-11-28T22:13:06.138890+00:00",
+  "matchedEntries": 1316,
+  "unattempted": 784,
+  "lastRunUTC": "2026-11-29T11:59:19.935083+00:00",
   "summary": {
     "not_found_or_unparsed": 244
   }
