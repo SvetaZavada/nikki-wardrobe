@@ -1952,14 +1952,38 @@
         "independent: score table not detected",
         "fandom: HTTPError HTTP Error 403: Forbidden"
       ]
+    },
+    "1020780028": {
+      "title": "Azure Water",
+      "status": "not_found_or_unparsed",
+      "details": [
+        "independent: HTTPError HTTP Error 404: Not Found",
+        "fandom: HTTPError HTTP Error 403: Forbidden"
+      ]
+    },
+    "1020780029": {
+      "title": "Flower Web",
+      "status": "not_found_or_unparsed",
+      "details": [
+        "independent: HTTPError HTTP Error 404: Not Found",
+        "fandom: HTTPError HTTP Error 403: Forbidden"
+      ]
+    },
+    "1020780060": {
+      "title": "Puffy Freshness",
+      "status": "not_found_or_unparsed",
+      "details": [
+        "independent: HTTPError HTTP Error 404: Not Found",
+        "fandom: HTTPError HTTP Error 403: Forbidden"
+      ]
     }
   },
   "gameVersion": "3.0.1",
   "totalCatalogEntries": 2344,
-  "matchedEntries": 2026,
-  "unattempted": 74,
-  "lastRunUTC": "2026-12-04T08:49:40.541412+00:00",
+  "matchedEntries": 2087,
+  "unattempted": 10,
+  "lastRunUTC": "2026-12-04T17:58:57.828917+00:00",
   "summary": {
-    "not_found_or_unparsed": 244
+    "not_found_or_unparsed": 247
   }
 }
