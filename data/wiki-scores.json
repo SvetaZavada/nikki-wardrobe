@@ -67176,6 +67176,4206 @@
       },
       "source": "independent",
       "url": "https://infinitynikki.wiki/Lightseeking_Concerto"
+    },
+    "1020710009": {
+      "id": "1020710009",
+      "title": "Subtle Gleam",
+      "variantIds": [
+        1020710009,
+        1022710009,
+        1023710009
+      ],
+      "rarity": 4,
+      "categoryId": 3,
+      "scores": {
+        "Elegant": {
+          "base": 11,
+          "max": 69
+        },
+        "Fresh": {
+          "base": 15,
+          "max": 93
+        },
+        "Sweet": {
+          "base": 83,
+          "max": 515
+        },
+        "Sexy": {
+          "base": 40,
+          "max": 248
+        },
+        "Cool": {
+          "base": 16,
+          "max": 100
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Subtle_Gleam"
+    },
+    "1020710020": {
+      "id": "1020710020",
+      "title": "Wind's Caress",
+      "variantIds": [
+        1020710020,
+        1022710020,
+        1023710020
+      ],
+      "rarity": 4,
+      "categoryId": 3,
+      "scores": {
+        "Elegant": {
+          "base": 43,
+          "max": 267
+        },
+        "Fresh": {
+          "base": 87,
+          "max": 540
+        },
+        "Sweet": {
+          "base": 13,
+          "max": 81
+        },
+        "Sexy": {
+          "base": 12,
+          "max": 75
+        },
+        "Cool": {
+          "base": 10,
+          "max": 62
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Wind's_Caress"
+    },
+    "1020710029": {
+      "id": "1020710029",
+      "title": "Nostalgic Breeze",
+      "variantIds": [
+        1020710029,
+        1022710029,
+        1023710029
+      ],
+      "rarity": 4,
+      "categoryId": 3,
+      "scores": {
+        "Elegant": {
+          "base": 14,
+          "max": 87
+        },
+        "Fresh": {
+          "base": 10,
+          "max": 62
+        },
+        "Sweet": {
+          "base": 86,
+          "max": 534
+        },
+        "Sexy": {
+          "base": 15,
+          "max": 93
+        },
+        "Cool": {
+          "base": 41,
+          "max": 255
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Nostalgic_Breeze"
+    },
+    "1020710045": {
+      "id": "1020710045",
+      "title": "Blossom Verses",
+      "variantIds": [
+        1020710045,
+        1022710045,
+        1023710045
+      ],
+      "rarity": 4,
+      "categoryId": 3,
+      "scores": {
+        "Elegant": {
+          "base": 86,
+          "max": 534
+        },
+        "Fresh": {
+          "base": 45,
+          "max": 279
+        },
+        "Sweet": {
+          "base": 11,
+          "max": 69
+        },
+        "Sexy": {
+          "base": 8,
+          "max": 50
+        },
+        "Cool": {
+          "base": 14,
+          "max": 87
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Blossom_Verses"
+    },
+    "1020710048": {
+      "id": "1020710048",
+      "title": "Twinkling Refractions",
+      "variantIds": [
+        1020710048,
+        1022710048,
+        1023710048
+      ],
+      "rarity": 4,
+      "categoryId": 3,
+      "scores": {
+        "Elegant": {
+          "base": 10,
+          "max": 62
+        },
+        "Fresh": {
+          "base": 44,
+          "max": 273
+        },
+        "Sweet": {
+          "base": 84,
+          "max": 521
+        },
+        "Sexy": {
+          "base": 14,
+          "max": 87
+        },
+        "Cool": {
+          "base": 14,
+          "max": 87
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Twinkling_Refractions"
+    },
+    "1020720009": {
+      "id": "1020720009",
+      "title": "Starry Trampoline",
+      "variantIds": [
+        1020720009,
+        1022720009,
+        1023720009
+      ],
+      "rarity": 4,
+      "categoryId": 4,
+      "scores": {
+        "Elegant": {
+          "base": 11,
+          "max": 69
+        },
+        "Fresh": {
+          "base": 11,
+          "max": 69
+        },
+        "Sweet": {
+          "base": 87,
+          "max": 540
+        },
+        "Sexy": {
+          "base": 42,
+          "max": 261
+        },
+        "Cool": {
+          "base": 14,
+          "max": 87
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Starry_Trampoline"
+    },
+    "1020720028": {
+      "id": "1020720028",
+      "title": "Cheerful Fisher",
+      "variantIds": [
+        1020720028,
+        1022720028,
+        1023720028
+      ],
+      "rarity": 4,
+      "categoryId": 4,
+      "scores": {
+        "Elegant": {
+          "base": 13,
+          "max": 81
+        },
+        "Fresh": {
+          "base": 12,
+          "max": 75
+        },
+        "Sweet": {
+          "base": 44,
+          "max": 273
+        },
+        "Sexy": {
+          "base": 10,
+          "max": 62
+        },
+        "Cool": {
+          "base": 87,
+          "max": 540
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Cheerful_Fisher"
+    },
+    "1020720045": {
+      "id": "1020720045",
+      "title": "Crowning Spring",
+      "variantIds": [
+        1020720045,
+        1022720045,
+        1023720045
+      ],
+      "rarity": 4,
+      "categoryId": 4,
+      "scores": {
+        "Elegant": {
+          "base": 82,
+          "max": 509
+        },
+        "Fresh": {
+          "base": 43,
+          "max": 267
+        },
+        "Sweet": {
+          "base": 15,
+          "max": 93
+        },
+        "Sexy": {
+          "base": 13,
+          "max": 81
+        },
+        "Cool": {
+          "base": 12,
+          "max": 75
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Crowning_Spring"
+    },
+    "1020720048": {
+      "id": "1020720048",
+      "title": "Sparkling Reverie",
+      "variantIds": [
+        1020720048,
+        1022720048,
+        1023720048
+      ],
+      "rarity": 4,
+      "categoryId": 4,
+      "scores": {
+        "Elegant": {
+          "base": 13,
+          "max": 81
+        },
+        "Fresh": {
+          "base": 43,
+          "max": 267
+        },
+        "Sweet": {
+          "base": 83,
+          "max": 515
+        },
+        "Sexy": {
+          "base": 14,
+          "max": 87
+        },
+        "Cool": {
+          "base": 12,
+          "max": 75
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Sparkling_Reverie"
+    },
+    "1020720060": {
+      "id": "1020720060",
+      "title": "Azure Ripples",
+      "variantIds": [
+        1020720060,
+        1022720060,
+        1023720060
+      ],
+      "rarity": 4,
+      "categoryId": 4,
+      "scores": {
+        "Elegant": {
+          "base": 44,
+          "max": 273
+        },
+        "Fresh": {
+          "base": 10,
+          "max": 62
+        },
+        "Sweet": {
+          "base": 92,
+          "max": 571
+        },
+        "Sexy": {
+          "base": 8,
+          "max": 50
+        },
+        "Cool": {
+          "base": 11,
+          "max": 69
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Azure_Ripples"
+    },
+    "1020720130": {
+      "id": "1020720130",
+      "title": "Night's Conductor",
+      "variantIds": [
+        1020720130,
+        1022720130,
+        1023720130
+      ],
+      "rarity": 4,
+      "categoryId": 4,
+      "scores": {
+        "Elegant": {
+          "base": 45,
+          "max": 279
+        },
+        "Fresh": {
+          "base": 11,
+          "max": 69
+        },
+        "Sweet": {
+          "base": 86,
+          "max": 534
+        },
+        "Sexy": {
+          "base": 10,
+          "max": 62
+        },
+        "Cool": {
+          "base": 13,
+          "max": 81
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Night's_Conductor"
+    },
+    "1020730020": {
+      "id": "1020730020",
+      "title": "Twilight's Veil",
+      "variantIds": [
+        1020730020,
+        1022730020,
+        1023730020
+      ],
+      "rarity": 4,
+      "categoryId": 5,
+      "scores": {
+        "Elegant": {
+          "base": 42,
+          "max": 261
+        },
+        "Fresh": {
+          "base": 86,
+          "max": 534
+        },
+        "Sweet": {
+          "base": 14,
+          "max": 87
+        },
+        "Sexy": {
+          "base": 12,
+          "max": 75
+        },
+        "Cool": {
+          "base": 11,
+          "max": 69
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Twilight's_Veil"
+    },
+    "1020730028": {
+      "id": "1020730028",
+      "title": "Tiny Bites",
+      "variantIds": [
+        1020730028,
+        1022730028,
+        1023730028
+      ],
+      "rarity": 4,
+      "categoryId": 5,
+      "scores": {
+        "Elegant": {
+          "base": 12,
+          "max": 75
+        },
+        "Fresh": {
+          "base": 10,
+          "max": 62
+        },
+        "Sweet": {
+          "base": 43,
+          "max": 267
+        },
+        "Sexy": {
+          "base": 11,
+          "max": 69
+        },
+        "Cool": {
+          "base": 88,
+          "max": 546
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Tiny_Bites"
+    },
+    "1020730036": {
+      "id": "1020730036",
+      "title": "Emergency Response",
+      "variantIds": [
+        1020730036,
+        1022730036,
+        1023730036
+      ],
+      "rarity": 4,
+      "categoryId": 5,
+      "scores": {
+        "Elegant": {
+          "base": 9,
+          "max": 56
+        },
+        "Fresh": {
+          "base": 45,
+          "max": 279
+        },
+        "Sweet": {
+          "base": 10,
+          "max": 62
+        },
+        "Sexy": {
+          "base": 10,
+          "max": 62
+        },
+        "Cool": {
+          "base": 90,
+          "max": 558
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Emergency_Response"
+    },
+    "1020730045": {
+      "id": "1020730045",
+      "title": "Resurrected Shine",
+      "variantIds": [
+        1020730045,
+        1022730045,
+        1023730045
+      ],
+      "rarity": 4,
+      "categoryId": 5,
+      "scores": {
+        "Elegant": {
+          "base": 87,
+          "max": 540
+        },
+        "Fresh": {
+          "base": 44,
+          "max": 273
+        },
+        "Sweet": {
+          "base": 9,
+          "max": 56
+        },
+        "Sexy": {
+          "base": 9,
+          "max": 56
+        },
+        "Cool": {
+          "base": 16,
+          "max": 100
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Resurrected_Shine"
+    },
+    "1020730130": {
+      "id": "1020730130",
+      "title": "Trailing Melody",
+      "variantIds": [
+        1020730130,
+        1022730130,
+        1023730130
+      ],
+      "rarity": 4,
+      "categoryId": 5,
+      "scores": {
+        "Elegant": {
+          "base": 43,
+          "max": 267
+        },
+        "Fresh": {
+          "base": 12,
+          "max": 75
+        },
+        "Sweet": {
+          "base": 87,
+          "max": 540
+        },
+        "Sexy": {
+          "base": 12,
+          "max": 75
+        },
+        "Cool": {
+          "base": 12,
+          "max": 75
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Trailing_Melody"
+    },
+    "1020750009": {
+      "id": "1020750009",
+      "title": "Glittering Change",
+      "variantIds": [
+        1020750009,
+        1022750009,
+        1023750009
+      ],
+      "rarity": 4,
+      "categoryId": 16,
+      "scores": {
+        "Elegant": {
+          "base": 15,
+          "max": 93
+        },
+        "Fresh": {
+          "base": 14,
+          "max": 87
+        },
+        "Sweet": {
+          "base": 82,
+          "max": 509
+        },
+        "Sexy": {
+          "base": 42,
+          "max": 261
+        },
+        "Cool": {
+          "base": 12,
+          "max": 75
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Glittering_Change"
+    },
+    "1020750048": {
+      "id": "1020750048",
+      "title": "Gentle Touch",
+      "variantIds": [
+        1020750048,
+        1022750048,
+        1023750048
+      ],
+      "rarity": 4,
+      "categoryId": 16,
+      "scores": {
+        "Elegant": {
+          "base": 15,
+          "max": 93
+        },
+        "Fresh": {
+          "base": 43,
+          "max": 267
+        },
+        "Sweet": {
+          "base": 86,
+          "max": 534
+        },
+        "Sexy": {
+          "base": 10,
+          "max": 62
+        },
+        "Cool": {
+          "base": 11,
+          "max": 69
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Gentle_Touch"
+    },
+    "1020760009": {
+      "id": "1020760009",
+      "title": "Rising Star",
+      "variantIds": [
+        1020760009,
+        1022760009,
+        1023760009
+      ],
+      "rarity": 4,
+      "categoryId": 7,
+      "scores": {
+        "Elegant": {
+          "base": 10,
+          "max": 62
+        },
+        "Fresh": {
+          "base": 16,
+          "max": 100
+        },
+        "Sweet": {
+          "base": 85,
+          "max": 527
+        },
+        "Sexy": {
+          "base": 45,
+          "max": 279
+        },
+        "Cool": {
+          "base": 9,
+          "max": 56
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Rising_Star"
+    },
+    "1020760020": {
+      "id": "1020760020",
+      "title": "Past Fragrance",
+      "variantIds": [
+        1020760020,
+        1022760020,
+        1023760020
+      ],
+      "rarity": 4,
+      "categoryId": 7,
+      "scores": {
+        "Elegant": {
+          "base": 40,
+          "max": 248
+        },
+        "Fresh": {
+          "base": 85,
+          "max": 527
+        },
+        "Sweet": {
+          "base": 11,
+          "max": 69
+        },
+        "Sexy": {
+          "base": 14,
+          "max": 87
+        },
+        "Cool": {
+          "base": 15,
+          "max": 93
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Past_Fragrance"
+    },
+    "1020760048": {
+      "id": "1020760048",
+      "title": "Flowing Ripple",
+      "variantIds": [
+        1020760048,
+        1022760048,
+        1023760048
+      ],
+      "rarity": 4,
+      "categoryId": 7,
+      "scores": {
+        "Elegant": {
+          "base": 8,
+          "max": 50
+        },
+        "Fresh": {
+          "base": 44,
+          "max": 273
+        },
+        "Sweet": {
+          "base": 87,
+          "max": 540
+        },
+        "Sexy": {
+          "base": 11,
+          "max": 69
+        },
+        "Cool": {
+          "base": 15,
+          "max": 93
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Flowing_Ripple"
+    },
+    "1020770020": {
+      "id": "1020770020",
+      "title": "Lingering Memory",
+      "variantIds": [
+        1020770020,
+        1022770020,
+        1023770020
+      ],
+      "rarity": 4,
+      "categoryId": 12,
+      "scores": {
+        "Elegant": {
+          "base": 44,
+          "max": 273
+        },
+        "Fresh": {
+          "base": 87,
+          "max": 540
+        },
+        "Sweet": {
+          "base": 9,
+          "max": 56
+        },
+        "Sexy": {
+          "base": 16,
+          "max": 100
+        },
+        "Cool": {
+          "base": 10,
+          "max": 62
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Lingering_Memory"
+    },
+    "1020770028": {
+      "id": "1020770028",
+      "title": "Splashy Gloves",
+      "variantIds": [
+        1020770028,
+        1022770028,
+        1023770028
+      ],
+      "rarity": 4,
+      "categoryId": 12,
+      "scores": {
+        "Elegant": {
+          "base": 12,
+          "max": 75
+        },
+        "Fresh": {
+          "base": 10,
+          "max": 62
+        },
+        "Sweet": {
+          "base": 46,
+          "max": 286
+        },
+        "Sexy": {
+          "base": 9,
+          "max": 56
+        },
+        "Cool": {
+          "base": 88,
+          "max": 546
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Splashy_Gloves"
+    },
+    "1020770036": {
+      "id": "1020770036",
+      "title": "Precise Maneuver",
+      "variantIds": [
+        1020770036,
+        1022770036,
+        1023770036
+      ],
+      "rarity": 4,
+      "categoryId": 12,
+      "scores": {
+        "Elegant": {
+          "base": 13,
+          "max": 81
+        },
+        "Fresh": {
+          "base": 45,
+          "max": 279
+        },
+        "Sweet": {
+          "base": 10,
+          "max": 62
+        },
+        "Sexy": {
+          "base": 10,
+          "max": 62
+        },
+        "Cool": {
+          "base": 86,
+          "max": 534
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Precise_Maneuver"
+    },
+    "1020770045": {
+      "id": "1020770045",
+      "title": "Monsoon Messenger",
+      "variantIds": [
+        1020770045,
+        1022770045,
+        1023770045
+      ],
+      "rarity": 4,
+      "categoryId": 12,
+      "scores": {
+        "Elegant": {
+          "base": 81,
+          "max": 503
+        },
+        "Fresh": {
+          "base": 39,
+          "max": 242
+        },
+        "Sweet": {
+          "base": 15,
+          "max": 93
+        },
+        "Sexy": {
+          "base": 15,
+          "max": 93
+        },
+        "Cool": {
+          "base": 14,
+          "max": 87
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Monsoon_Messenger"
+    },
+    "1020770060": {
+      "id": "1020770060",
+      "title": "Cool Touch",
+      "variantIds": [
+        1020770060,
+        1022770060,
+        1023770060
+      ],
+      "rarity": 4,
+      "categoryId": 12,
+      "scores": {
+        "Elegant": {
+          "base": 43,
+          "max": 267
+        },
+        "Fresh": {
+          "base": 9,
+          "max": 56
+        },
+        "Sweet": {
+          "base": 84,
+          "max": 521
+        },
+        "Sexy": {
+          "base": 13,
+          "max": 81
+        },
+        "Cool": {
+          "base": 16,
+          "max": 100
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Cool_Touch"
+    },
+    "1020770130": {
+      "id": "1020770130",
+      "title": "Midnight Nocturne",
+      "variantIds": [
+        1020770130,
+        1022770130,
+        1023770130
+      ],
+      "rarity": 4,
+      "categoryId": 12,
+      "scores": {
+        "Elegant": {
+          "base": 46,
+          "max": 286
+        },
+        "Fresh": {
+          "base": 11,
+          "max": 69
+        },
+        "Sweet": {
+          "base": 90,
+          "max": 558
+        },
+        "Sexy": {
+          "base": 10,
+          "max": 62
+        },
+        "Cool": {
+          "base": 9,
+          "max": 56
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Midnight_Nocturne"
+    },
+    "1020900009": {
+      "id": "1020900009",
+      "title": "Tiny Star Wish",
+      "variantIds": [
+        1020900009,
+        1022900009,
+        1023900009
+      ],
+      "rarity": 4,
+      "categoryId": 8,
+      "scores": {
+        "Elegant": {
+          "base": 53,
+          "max": 329
+        },
+        "Fresh": {
+          "base": 93,
+          "max": 577
+        },
+        "Sweet": {
+          "base": 576,
+          "max": 3572
+        },
+        "Sexy": {
+          "base": 288,
+          "max": 1786
+        },
+        "Cool": {
+          "base": 90,
+          "max": 558
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Tiny_Star_Wish"
+    },
+    "1020900020": {
+      "id": "1020900020",
+      "title": "Sky Fall",
+      "variantIds": [
+        1020900020,
+        1022900020,
+        1023900020
+      ],
+      "rarity": 4,
+      "categoryId": 8,
+      "scores": {
+        "Elegant": {
+          "base": 284,
+          "max": 1761
+        },
+        "Fresh": {
+          "base": 561,
+          "max": 3479
+        },
+        "Sweet": {
+          "base": 80,
+          "max": 496
+        },
+        "Sexy": {
+          "base": 89,
+          "max": 552
+        },
+        "Cool": {
+          "base": 87,
+          "max": 540
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Sky_Fall"
+    },
+    "1020900036": {
+      "id": "1020900036",
+      "title": "Circuit Connection",
+      "variantIds": [
+        1020900036,
+        1022900036,
+        1023900036
+      ],
+      "rarity": 4,
+      "categoryId": 8,
+      "scores": {
+        "Elegant": {
+          "base": 88,
+          "max": 546
+        },
+        "Fresh": {
+          "base": 290,
+          "max": 1798
+        },
+        "Sweet": {
+          "base": 67,
+          "max": 416
+        },
+        "Sexy": {
+          "base": 104,
+          "max": 645
+        },
+        "Cool": {
+          "base": 551,
+          "max": 3417
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Circuit_Connection"
+    },
+    "1020900045": {
+      "id": "1020900045",
+      "title": "Pure Melody",
+      "variantIds": [
+        1020900045,
+        1022900045,
+        1023900045
+      ],
+      "rarity": 4,
+      "categoryId": 8,
+      "scores": {
+        "Elegant": {
+          "base": 566,
+          "max": 3510
+        },
+        "Fresh": {
+          "base": 278,
+          "max": 1724
+        },
+        "Sweet": {
+          "base": 70,
+          "max": 434
+        },
+        "Sexy": {
+          "base": 105,
+          "max": 651
+        },
+        "Cool": {
+          "base": 82,
+          "max": 509
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Pure_Melody"
+    },
+    "1020900048": {
+      "id": "1020900048",
+      "title": "Whispering Bubbles",
+      "variantIds": [
+        1020900048,
+        1022900048,
+        1023900048
+      ],
+      "rarity": 4,
+      "categoryId": 8,
+      "scores": {
+        "Elegant": {
+          "base": 79,
+          "max": 490
+        },
+        "Fresh": {
+          "base": 274,
+          "max": 1699
+        },
+        "Sweet": {
+          "base": 547,
+          "max": 3392
+        },
+        "Sexy": {
+          "base": 99,
+          "max": 614
+        },
+        "Cool": {
+          "base": 102,
+          "max": 633
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Whispering_Bubbles"
+    },
+    "1020900130": {
+      "id": "1020900130",
+      "title": "Melodic Heart",
+      "variantIds": [
+        1020900130,
+        1022900130,
+        1023900130
+      ],
+      "rarity": 4,
+      "categoryId": 8,
+      "scores": {
+        "Elegant": {
+          "base": 306,
+          "max": 1898
+        },
+        "Fresh": {
+          "base": 56,
+          "max": 348
+        },
+        "Sweet": {
+          "base": 576,
+          "max": 3572
+        },
+        "Sexy": {
+          "base": 55,
+          "max": 341
+        },
+        "Cool": {
+          "base": 106,
+          "max": 658
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Melodic_Heart"
+    },
+    "1020920036": {
+      "id": "1020920036",
+      "title": "Risk Prevention",
+      "variantIds": [
+        1020920036,
+        1022920036,
+        1023920036
+      ],
+      "rarity": 4,
+      "categoryId": 13,
+      "scores": {
+        "Elegant": {
+          "base": 9,
+          "max": 56
+        },
+        "Fresh": {
+          "base": 46,
+          "max": 286
+        },
+        "Sweet": {
+          "base": 8,
+          "max": 50
+        },
+        "Sexy": {
+          "base": 12,
+          "max": 75
+        },
+        "Cool": {
+          "base": 90,
+          "max": 558
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Risk_Prevention"
+    },
+    "1020930029": {
+      "id": "1020930029",
+      "title": "Field Posy",
+      "variantIds": [
+        1020930029,
+        1022930029,
+        1023930029
+      ],
+      "rarity": 4,
+      "categoryId": 9,
+      "scores": {
+        "Elegant": {
+          "base": 14,
+          "max": 87
+        },
+        "Fresh": {
+          "base": 15,
+          "max": 93
+        },
+        "Sweet": {
+          "base": 84,
+          "max": 521
+        },
+        "Sexy": {
+          "base": 10,
+          "max": 62
+        },
+        "Cool": {
+          "base": 42,
+          "max": 261
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Field_Posy"
+    },
+    "1020930036": {
+      "id": "1020930036",
+      "title": "Power Supply",
+      "variantIds": [
+        1020930036,
+        1022930036,
+        1023930036
+      ],
+      "rarity": 4,
+      "categoryId": 9,
+      "scores": {
+        "Elegant": {
+          "base": 13,
+          "max": 81
+        },
+        "Fresh": {
+          "base": 41,
+          "max": 255
+        },
+        "Sweet": {
+          "base": 15,
+          "max": 93
+        },
+        "Sexy": {
+          "base": 13,
+          "max": 81
+        },
+        "Cool": {
+          "base": 82,
+          "max": 509
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Power_Supply"
+    },
+    "1020940045": {
+      "id": "1020940045",
+      "title": "Windswept Plume",
+      "variantIds": [
+        1020940045,
+        1022940045,
+        1023940045
+      ],
+      "rarity": 4,
+      "categoryId": 20,
+      "scores": {
+        "Elegant": {
+          "base": 91,
+          "max": 565
+        },
+        "Fresh": {
+          "base": 43,
+          "max": 267
+        },
+        "Sweet": {
+          "base": 10,
+          "max": 62
+        },
+        "Sexy": {
+          "base": 10,
+          "max": 62
+        },
+        "Cool": {
+          "base": 11,
+          "max": 69
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Windswept_Plume"
+    },
+    "1020950028": {
+      "id": "1020950028",
+      "title": "Fishing Bliss",
+      "variantIds": [
+        1020950028,
+        1022950028,
+        1023950028
+      ],
+      "rarity": 4,
+      "categoryId": 14,
+      "scores": {
+        "Elegant": {
+          "base": 14,
+          "max": 87
+        },
+        "Fresh": {
+          "base": 15,
+          "max": 93
+        },
+        "Sweet": {
+          "base": 43,
+          "max": 267
+        },
+        "Sexy": {
+          "base": 9,
+          "max": 56
+        },
+        "Cool": {
+          "base": 84,
+          "max": 521
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Fishing_Bliss"
+    },
+    "1020950029": {
+      "id": "1020950029",
+      "title": "Golden Daylight",
+      "variantIds": [
+        1020950029,
+        1022950029,
+        1023950029
+      ],
+      "rarity": 4,
+      "categoryId": 14,
+      "scores": {
+        "Elegant": {
+          "base": 11,
+          "max": 69
+        },
+        "Fresh": {
+          "base": 13,
+          "max": 81
+        },
+        "Sweet": {
+          "base": 83,
+          "max": 515
+        },
+        "Sexy": {
+          "base": 15,
+          "max": 93
+        },
+        "Cool": {
+          "base": 42,
+          "max": 261
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Golden_Daylight"
+    },
+    "1020100083": {
+      "id": "1020100083",
+      "title": "Tomorrow's Vows",
+      "variantIds": [
+        1020100083,
+        1022100083,
+        1023100083
+      ],
+      "rarity": 4,
+      "categoryId": 0,
+      "scores": {
+        "Elegant": {
+          "base": 215,
+          "max": 1333
+        },
+        "Fresh": {
+          "base": 50,
+          "max": 310
+        },
+        "Sweet": {
+          "base": 426,
+          "max": 2642
+        },
+        "Sexy": {
+          "base": 78,
+          "max": 484
+        },
+        "Cool": {
+          "base": 40,
+          "max": 248
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Tomorrow's_Vows"
+    },
+    "1020100090": {
+      "id": "1020100090",
+      "title": "Windswept Wheat",
+      "variantIds": [
+        1020100090,
+        1022100090,
+        1023100090
+      ],
+      "rarity": 4,
+      "categoryId": 0,
+      "scores": {
+        "Elegant": {
+          "base": 59,
+          "max": 366
+        },
+        "Fresh": {
+          "base": 402,
+          "max": 2493
+        },
+        "Sweet": {
+          "base": 209,
+          "max": 1296
+        },
+        "Sexy": {
+          "base": 64,
+          "max": 397
+        },
+        "Cool": {
+          "base": 77,
+          "max": 478
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Windswept_Wheat"
+    },
+    "1020100101": {
+      "id": "1020100101",
+      "title": "Eternal Hope",
+      "variantIds": [
+        1020100101,
+        1022100101,
+        1023100101
+      ],
+      "rarity": 4,
+      "categoryId": 0,
+      "scores": {
+        "Elegant": {
+          "base": 61,
+          "max": 379
+        },
+        "Fresh": {
+          "base": 204,
+          "max": 1265
+        },
+        "Sweet": {
+          "base": 61,
+          "max": 379
+        },
+        "Sexy": {
+          "base": 432,
+          "max": 2679
+        },
+        "Cool": {
+          "base": 52,
+          "max": 323
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Eternal_Hope"
+    },
+    "1020200083": {
+      "id": "1020200083",
+      "title": "Through the Storm",
+      "variantIds": [
+        1020200083,
+        1022200083,
+        1023200083
+      ],
+      "rarity": 4,
+      "categoryId": 1,
+      "scores": {
+        "Elegant": {
+          "base": 90,
+          "max": 558
+        },
+        "Fresh": {
+          "base": 19,
+          "max": 118
+        },
+        "Sweet": {
+          "base": 188,
+          "max": 1166
+        },
+        "Sexy": {
+          "base": 19,
+          "max": 118
+        },
+        "Cool": {
+          "base": 21,
+          "max": 131
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Through_the_Storm"
+    },
+    "1020500083": {
+      "id": "1020500083",
+      "title": "Blooming Path",
+      "variantIds": [
+        1020500083,
+        1022500083,
+        1023500083
+      ],
+      "rarity": 4,
+      "categoryId": 11,
+      "scores": {
+        "Elegant": {
+          "base": 70,
+          "max": 434
+        },
+        "Fresh": {
+          "base": 14,
+          "max": 87
+        },
+        "Sweet": {
+          "base": 139,
+          "max": 862
+        },
+        "Sexy": {
+          "base": 23,
+          "max": 143
+        },
+        "Cool": {
+          "base": 24,
+          "max": 149
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Blooming_Path"
+    },
+    "1020500090": {
+      "id": "1020500090",
+      "title": "Breezy Cotton",
+      "variantIds": [
+        1020500090,
+        1022500090,
+        1023500090
+      ],
+      "rarity": 4,
+      "categoryId": 11,
+      "scores": {
+        "Elegant": {
+          "base": 18,
+          "max": 112
+        },
+        "Fresh": {
+          "base": 136,
+          "max": 844
+        },
+        "Sweet": {
+          "base": 72,
+          "max": 447
+        },
+        "Sexy": {
+          "base": 23,
+          "max": 143
+        },
+        "Cool": {
+          "base": 20,
+          "max": 124
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Breezy_Cotton"
+    },
+    "1020500101": {
+      "id": "1020500101",
+      "title": "Tomorrow's Wish",
+      "variantIds": [
+        1020500101,
+        1022500101,
+        1023500101
+      ],
+      "rarity": 4,
+      "categoryId": 11,
+      "scores": {
+        "Elegant": {
+          "base": 17,
+          "max": 106
+        },
+        "Fresh": {
+          "base": 70,
+          "max": 434
+        },
+        "Sweet": {
+          "base": 19,
+          "max": 118
+        },
+        "Sexy": {
+          "base": 148,
+          "max": 918
+        },
+        "Cool": {
+          "base": 16,
+          "max": 100
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Tomorrow's_Wish"
+    },
+    "1020600083": {
+      "id": "1020600083",
+      "title": "Bright Tomorrow",
+      "variantIds": [
+        1020600083,
+        1022600083,
+        1023600083
+      ],
+      "rarity": 4,
+      "categoryId": 2,
+      "scores": {
+        "Elegant": {
+          "base": 103,
+          "max": 639
+        },
+        "Fresh": {
+          "base": 35,
+          "max": 217
+        },
+        "Sweet": {
+          "base": 204,
+          "max": 1265
+        },
+        "Sexy": {
+          "base": 35,
+          "max": 217
+        },
+        "Cool": {
+          "base": 28,
+          "max": 174
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Bright_Tomorrow"
+    },
+    "1020600090": {
+      "id": "1020600090",
+      "title": "Homeland's Nostalgia",
+      "variantIds": [
+        1020600090,
+        1022600090,
+        1023600090
+      ],
+      "rarity": 4,
+      "categoryId": 2,
+      "scores": {
+        "Elegant": {
+          "base": 28,
+          "max": 174
+        },
+        "Fresh": {
+          "base": 204,
+          "max": 1265
+        },
+        "Sweet": {
+          "base": 102,
+          "max": 633
+        },
+        "Sexy": {
+          "base": 36,
+          "max": 224
+        },
+        "Cool": {
+          "base": 35,
+          "max": 217
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Homeland's_Nostalgia"
+    },
+    "1020600101": {
+      "id": "1020600101",
+      "title": "Tomorrow's Dream",
+      "variantIds": [
+        1020600101,
+        1022600101,
+        1023600101
+      ],
+      "rarity": 4,
+      "categoryId": 2,
+      "scores": {
+        "Elegant": {
+          "base": 31,
+          "max": 193
+        },
+        "Fresh": {
+          "base": 108,
+          "max": 670
+        },
+        "Sweet": {
+          "base": 20,
+          "max": 124
+        },
+        "Sexy": {
+          "base": 222,
+          "max": 1377
+        },
+        "Cool": {
+          "base": 24,
+          "max": 149
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Tomorrow's_Dream"
+    },
+    "1020710083": {
+      "id": "1020710083",
+      "title": "A New Dawn",
+      "variantIds": [
+        1020710083,
+        1022710083,
+        1023710083
+      ],
+      "rarity": 4,
+      "categoryId": 3,
+      "scores": {
+        "Elegant": {
+          "base": 50,
+          "max": 310
+        },
+        "Fresh": {
+          "base": 17,
+          "max": 106
+        },
+        "Sweet": {
+          "base": 102,
+          "max": 633
+        },
+        "Sexy": {
+          "base": 16,
+          "max": 100
+        },
+        "Cool": {
+          "base": 18,
+          "max": 112
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/A_New_Dawn"
+    },
+    "1020710090": {
+      "id": "1020710090",
+      "title": "Hopeful Knot",
+      "variantIds": [
+        1020710090,
+        1022710090,
+        1023710090
+      ],
+      "rarity": 4,
+      "categoryId": 3,
+      "scores": {
+        "Elegant": {
+          "base": 18,
+          "max": 112
+        },
+        "Fresh": {
+          "base": 105,
+          "max": 651
+        },
+        "Sweet": {
+          "base": 54,
+          "max": 335
+        },
+        "Sexy": {
+          "base": 16,
+          "max": 100
+        },
+        "Cool": {
+          "base": 10,
+          "max": 62
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Hopeful_Knot"
+    },
+    "1020710101": {
+      "id": "1020710101",
+      "title": "Wishing Star",
+      "variantIds": [
+        1020710101,
+        1022710101,
+        1023710101
+      ],
+      "rarity": 4,
+      "categoryId": 3,
+      "scores": {
+        "Elegant": {
+          "base": 15,
+          "max": 93
+        },
+        "Fresh": {
+          "base": 54,
+          "max": 335
+        },
+        "Sweet": {
+          "base": 19,
+          "max": 118
+        },
+        "Sexy": {
+          "base": 104,
+          "max": 645
+        },
+        "Cool": {
+          "base": 10,
+          "max": 62
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Wishing_Star"
+    },
+    "1020720083": {
+      "id": "1020720083",
+      "title": "Cradle of Wish",
+      "variantIds": [
+        1020720083,
+        1022720083,
+        1023720083
+      ],
+      "rarity": 4,
+      "categoryId": 4,
+      "scores": {
+        "Elegant": {
+          "base": 52,
+          "max": 323
+        },
+        "Fresh": {
+          "base": 18,
+          "max": 112
+        },
+        "Sweet": {
+          "base": 107,
+          "max": 664
+        },
+        "Sexy": {
+          "base": 10,
+          "max": 62
+        },
+        "Cool": {
+          "base": 15,
+          "max": 93
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Cradle_of_Wish"
+    },
+    "1020720090": {
+      "id": "1020720090",
+      "title": "Harvest's Blessing",
+      "variantIds": [
+        1020720090,
+        1022720090,
+        1023720090
+      ],
+      "rarity": 4,
+      "categoryId": 4,
+      "scores": {
+        "Elegant": {
+          "base": 251,
+          "max": 1560
+        },
+        "Fresh": {
+          "base": 271,
+          "max": 1683
+        },
+        "Sweet": {
+          "base": 927,
+          "max": 5750
+        },
+        "Sexy": {
+          "base": 1860,
+          "max": 11536
+        },
+        "Cool": {
+          "base": 268,
+          "max": 1666
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Harvest's_Blessing"
+    },
+    "1020730083": {
+      "id": "1020730083",
+      "title": "Weaving Spring",
+      "variantIds": [
+        1020730083,
+        1022730083,
+        1023730083
+      ],
+      "rarity": 4,
+      "categoryId": 5,
+      "scores": {
+        "Elegant": {
+          "base": 53,
+          "max": 329
+        },
+        "Fresh": {
+          "base": 19,
+          "max": 118
+        },
+        "Sweet": {
+          "base": 101,
+          "max": 627
+        },
+        "Sexy": {
+          "base": 15,
+          "max": 93
+        },
+        "Cool": {
+          "base": 15,
+          "max": 93
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Weaving_Spring"
+    },
+    "1020730090": {
+      "id": "1020730090",
+      "title": "Wishbird Return",
+      "variantIds": [
+        1020730090,
+        1022730090,
+        1023730090
+      ],
+      "rarity": 4,
+      "categoryId": 5,
+      "scores": {
+        "Elegant": {
+          "base": 12,
+          "max": 75
+        },
+        "Fresh": {
+          "base": 107,
+          "max": 664
+        },
+        "Sweet": {
+          "base": 55,
+          "max": 341
+        },
+        "Sexy": {
+          "base": 17,
+          "max": 106
+        },
+        "Cool": {
+          "base": 10,
+          "max": 62
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Wishbird_Return"
+    },
+    "1020730101": {
+      "id": "1020730101",
+      "title": "Wishing Heart",
+      "variantIds": [
+        1020730101,
+        1022730101,
+        1023730101
+      ],
+      "rarity": 4,
+      "categoryId": 5,
+      "scores": {
+        "Elegant": {
+          "base": 11,
+          "max": 69
+        },
+        "Fresh": {
+          "base": 55,
+          "max": 341
+        },
+        "Sweet": {
+          "base": 11,
+          "max": 69
+        },
+        "Sexy": {
+          "base": 112,
+          "max": 695
+        },
+        "Cool": {
+          "base": 14,
+          "max": 87
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Wishing_Heart"
+    },
+    "1020750090": {
+      "id": "1020750090",
+      "title": "Languid Windmill",
+      "variantIds": [
+        1020750090,
+        1022750090,
+        1023750090
+      ],
+      "rarity": 4,
+      "categoryId": 16,
+      "scores": {
+        "Elegant": {
+          "base": 14,
+          "max": 87
+        },
+        "Fresh": {
+          "base": 108,
+          "max": 670
+        },
+        "Sweet": {
+          "base": 52,
+          "max": 323
+        },
+        "Sexy": {
+          "base": 11,
+          "max": 69
+        },
+        "Cool": {
+          "base": 18,
+          "max": 112
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Languid_Windmill"
+    },
+    "1020750101": {
+      "id": "1020750101",
+      "title": "Circling Thoughts",
+      "variantIds": [
+        1020750101,
+        1022750101,
+        1023750101
+      ],
+      "rarity": 4,
+      "categoryId": 16,
+      "scores": {
+        "Elegant": {
+          "base": 13,
+          "max": 81
+        },
+        "Fresh": {
+          "base": 56,
+          "max": 348
+        },
+        "Sweet": {
+          "base": 16,
+          "max": 100
+        },
+        "Sexy": {
+          "base": 107,
+          "max": 664
+        },
+        "Cool": {
+          "base": 10,
+          "max": 62
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Circling_Thoughts"
+    },
+    "1020900083": {
+      "id": "1020900083",
+      "title": "Paper Crane's Flight",
+      "variantIds": [
+        1020900083,
+        1022900083,
+        1023900083
+      ],
+      "rarity": 4,
+      "categoryId": 8,
+      "scores": {
+        "Elegant": {
+          "base": 357,
+          "max": 2214
+        },
+        "Fresh": {
+          "base": 108,
+          "max": 670
+        },
+        "Sweet": {
+          "base": 717,
+          "max": 4446
+        },
+        "Sexy": {
+          "base": 76,
+          "max": 472
+        },
+        "Cool": {
+          "base": 92,
+          "max": 571
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Paper_Crane's_Flight"
+    },
+    "1020900090": {
+      "id": "1020900090",
+      "title": "Song of Harvest",
+      "variantIds": [
+        1020900090,
+        1022900090,
+        1023900090
+      ],
+      "rarity": 4,
+      "categoryId": 8,
+      "scores": {
+        "Elegant": {
+          "base": 113,
+          "max": 701
+        },
+        "Fresh": {
+          "base": 715,
+          "max": 4433
+        },
+        "Sweet": {
+          "base": 341,
+          "max": 2115
+        },
+        "Sexy": {
+          "base": 73,
+          "max": 453
+        },
+        "Cool": {
+          "base": 108,
+          "max": 670
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Song_of_Harvest"
+    },
+    "1020900101": {
+      "id": "1020900101",
+      "title": "Wishwoven Threads",
+      "variantIds": [
+        1020900101,
+        1022900101,
+        1023900101
+      ],
+      "rarity": 4,
+      "categoryId": 8,
+      "scores": {
+        "Elegant": {
+          "base": 100,
+          "max": 620
+        },
+        "Fresh": {
+          "base": 357,
+          "max": 2214
+        },
+        "Sweet": {
+          "base": 103,
+          "max": 639
+        },
+        "Sexy": {
+          "base": 666,
+          "max": 4130
+        },
+        "Cool": {
+          "base": 124,
+          "max": 769
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Wishwoven_Threads"
+    },
+    "1020100056": {
+      "id": "1020100056",
+      "title": "Dancing Waves",
+      "variantIds": [
+        1020100056,
+        1022100056,
+        1023100056
+      ],
+      "rarity": 4,
+      "categoryId": 0,
+      "scores": {
+        "Elegant": {
+          "base": 43,
+          "max": 267
+        },
+        "Fresh": {
+          "base": 205,
+          "max": 1271
+        },
+        "Sweet": {
+          "base": 77,
+          "max": 478
+        },
+        "Sexy": {
+          "base": 74,
+          "max": 459
+        },
+        "Cool": {
+          "base": 411,
+          "max": 2549
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Dancing_Waves"
+    },
+    "1020100058": {
+      "id": "1020100058",
+      "title": "Dappled Light",
+      "variantIds": [
+        1020100058,
+        1022100058,
+        1023100058
+      ],
+      "rarity": 4,
+      "categoryId": 0,
+      "scores": {
+        "Elegant": {
+          "base": 63,
+          "max": 391
+        },
+        "Fresh": {
+          "base": 436,
+          "max": 2704
+        },
+        "Sweet": {
+          "base": 42,
+          "max": 261
+        },
+        "Sexy": {
+          "base": 45,
+          "max": 279
+        },
+        "Cool": {
+          "base": 223,
+          "max": 1383
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Dappled_Light"
+    },
+    "1020100084": {
+      "id": "1020100084",
+      "title": "Gilded Fragrance",
+      "variantIds": [
+        1020100084,
+        1022100084,
+        1023100084
+      ],
+      "rarity": 4,
+      "categoryId": 0,
+      "scores": {
+        "Elegant": {
+          "base": 399,
+          "max": 2474
+        },
+        "Fresh": {
+          "base": 65,
+          "max": 403
+        },
+        "Sweet": {
+          "base": 68,
+          "max": 422
+        },
+        "Sexy": {
+          "base": 213,
+          "max": 1321
+        },
+        "Cool": {
+          "base": 65,
+          "max": 403
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Gilded_Fragrance"
+    },
+    "1020100092": {
+      "id": "1020100092",
+      "title": "Mellifluous Melody",
+      "variantIds": [
+        1020100092,
+        1022100092,
+        1023100092
+      ],
+      "rarity": 4,
+      "categoryId": 0,
+      "scores": {
+        "Elegant": {
+          "base": 211,
+          "max": 1309
+        },
+        "Fresh": {
+          "base": 54,
+          "max": 335
+        },
+        "Sweet": {
+          "base": 433,
+          "max": 2685
+        },
+        "Sexy": {
+          "base": 50,
+          "max": 310
+        },
+        "Cool": {
+          "base": 61,
+          "max": 379
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Mellifluous_Melody"
+    },
+    "1020200058": {
+      "id": "1020200058",
+      "title": "Emerald Fluttering",
+      "variantIds": [
+        1020200058,
+        1022200058,
+        1023200058
+      ],
+      "rarity": 4,
+      "categoryId": 1,
+      "scores": {
+        "Elegant": {
+          "base": 17,
+          "max": 106
+        },
+        "Fresh": {
+          "base": 182,
+          "max": 1129
+        },
+        "Sweet": {
+          "base": 26,
+          "max": 162
+        },
+        "Sexy": {
+          "base": 23,
+          "max": 143
+        },
+        "Cool": {
+          "base": 91,
+          "max": 565
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Emerald_Fluttering"
+    },
+    "1020300056": {
+      "id": "1020300056",
+      "title": "Set Sail",
+      "variantIds": [
+        1020300056,
+        1022300056,
+        1023300056
+      ],
+      "rarity": 4,
+      "categoryId": 15,
+      "scores": {
+        "Elegant": {
+          "base": 35,
+          "max": 217
+        },
+        "Fresh": {
+          "base": 176,
+          "max": 1092
+        },
+        "Sweet": {
+          "base": 56,
+          "max": 348
+        },
+        "Sexy": {
+          "base": 55,
+          "max": 341
+        },
+        "Cool": {
+          "base": 354,
+          "max": 2195
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Set_Sail"
+    },
+    "1020410056": {
+      "id": "1020410056",
+      "title": "Riding the Breeze",
+      "variantIds": [
+        1020410056,
+        1022410056,
+        1023410056
+      ],
+      "rarity": 4,
+      "categoryId": 19,
+      "scores": {
+        "Elegant": {
+          "base": 59,
+          "max": 366
+        },
+        "Fresh": {
+          "base": 170,
+          "max": 1054
+        },
+        "Sweet": {
+          "base": 44,
+          "max": 273
+        },
+        "Sexy": {
+          "base": 53,
+          "max": 329
+        },
+        "Cool": {
+          "base": 349,
+          "max": 2164
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Riding_the_Breeze"
+    },
+    "1020500056": {
+      "id": "1020500056",
+      "title": "Shallow Reflections",
+      "variantIds": [
+        1020500056,
+        1022500056,
+        1023500056
+      ],
+      "rarity": 4,
+      "categoryId": 11,
+      "scores": {
+        "Elegant": {
+          "base": 19,
+          "max": 118
+        },
+        "Fresh": {
+          "base": 70,
+          "max": 434
+        },
+        "Sweet": {
+          "base": 19,
+          "max": 118
+        },
+        "Sexy": {
+          "base": 18,
+          "max": 112
+        },
+        "Cool": {
+          "base": 144,
+          "max": 893
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Shallow_Reflections"
+    },
+    "1020500058": {
+      "id": "1020500058",
+      "title": "Forest Footprints",
+      "variantIds": [
+        1020500058,
+        1022500058,
+        1023500058
+      ],
+      "rarity": 4,
+      "categoryId": 11,
+      "scores": {
+        "Elegant": {
+          "base": 14,
+          "max": 87
+        },
+        "Fresh": {
+          "base": 142,
+          "max": 881
+        },
+        "Sweet": {
+          "base": 19,
+          "max": 118
+        },
+        "Sexy": {
+          "base": 22,
+          "max": 137
+        },
+        "Cool": {
+          "base": 72,
+          "max": 447
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Forest_Footprints"
+    },
+    "1020500084": {
+      "id": "1020500084",
+      "title": "Snowy Dream",
+      "variantIds": [
+        1020500084,
+        1022500084,
+        1023500084
+      ],
+      "rarity": 4,
+      "categoryId": 11,
+      "scores": {
+        "Elegant": {
+          "base": 137,
+          "max": 850
+        },
+        "Fresh": {
+          "base": 25,
+          "max": 155
+        },
+        "Sweet": {
+          "base": 15,
+          "max": 93
+        },
+        "Sexy": {
+          "base": 70,
+          "max": 434
+        },
+        "Cool": {
+          "base": 24,
+          "max": 149
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Snowy_Dream"
+    },
+    "1020500092": {
+      "id": "1020500092",
+      "title": "Soft Bibcoon Socks",
+      "variantIds": [
+        1020500092,
+        1022500092,
+        1023500092
+      ],
+      "rarity": 4,
+      "categoryId": 11,
+      "scores": {
+        "Elegant": {
+          "base": 66,
+          "max": 410
+        },
+        "Fresh": {
+          "base": 18,
+          "max": 112
+        },
+        "Sweet": {
+          "base": 139,
+          "max": 862
+        },
+        "Sexy": {
+          "base": 24,
+          "max": 149
+        },
+        "Cool": {
+          "base": 23,
+          "max": 143
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Soft_Bibcoon_Socks"
+    },
+    "1020600056": {
+      "id": "1020600056",
+      "title": "Gentle Ripples",
+      "variantIds": [
+        1020600056,
+        1022600056,
+        1023600056
+      ],
+      "rarity": 4,
+      "categoryId": 2,
+      "scores": {
+        "Elegant": {
+          "base": 21,
+          "max": 131
+        },
+        "Fresh": {
+          "base": 111,
+          "max": 689
+        },
+        "Sweet": {
+          "base": 29,
+          "max": 180
+        },
+        "Sexy": {
+          "base": 26,
+          "max": 162
+        },
+        "Cool": {
+          "base": 219,
+          "max": 1358
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Gentle_Ripples"
+    },
+    "1020600058": {
+      "id": "1020600058",
+      "title": "Forest Sprint",
+      "variantIds": [
+        1020600058,
+        1022600058,
+        1023600058
+      ],
+      "rarity": 4,
+      "categoryId": 2,
+      "scores": {
+        "Elegant": {
+          "base": 39,
+          "max": 242
+        },
+        "Fresh": {
+          "base": 207,
+          "max": 1284
+        },
+        "Sweet": {
+          "base": 38,
+          "max": 236
+        },
+        "Sexy": {
+          "base": 20,
+          "max": 124
+        },
+        "Cool": {
+          "base": 101,
+          "max": 627
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Forest_Sprint"
+    },
+    "1020600084": {
+      "id": "1020600084",
+      "title": "Purrfect Steps",
+      "variantIds": [
+        1020600084,
+        1022600084,
+        1023600084
+      ],
+      "rarity": 4,
+      "categoryId": 2,
+      "scores": {
+        "Elegant": {
+          "base": 214,
+          "max": 1327
+        },
+        "Fresh": {
+          "base": 26,
+          "max": 162
+        },
+        "Sweet": {
+          "base": 39,
+          "max": 242
+        },
+        "Sexy": {
+          "base": 105,
+          "max": 651
+        },
+        "Cool": {
+          "base": 21,
+          "max": 131
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Purrfect_Steps"
+    },
+    "1020600092": {
+      "id": "1020600092",
+      "title": "Unending Dance",
+      "variantIds": [
+        1020600092,
+        1022600092,
+        1023600092
+      ],
+      "rarity": 4,
+      "categoryId": 2,
+      "scores": {
+        "Elegant": {
+          "base": 108,
+          "max": 670
+        },
+        "Fresh": {
+          "base": 25,
+          "max": 155
+        },
+        "Sweet": {
+          "base": 210,
+          "max": 1302
+        },
+        "Sexy": {
+          "base": 23,
+          "max": 143
+        },
+        "Cool": {
+          "base": 39,
+          "max": 242
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Unending_Dance"
+    },
+    "1020710056": {
+      "id": "1020710056",
+      "title": "Guiding Star",
+      "variantIds": [
+        1020710056,
+        1022710056,
+        1023710056
+      ],
+      "rarity": 4,
+      "categoryId": 3,
+      "scores": {
+        "Elegant": {
+          "base": 15,
+          "max": 93
+        },
+        "Fresh": {
+          "base": 52,
+          "max": 323
+        },
+        "Sweet": {
+          "base": 10,
+          "max": 62
+        },
+        "Sexy": {
+          "base": 18,
+          "max": 112
+        },
+        "Cool": {
+          "base": 108,
+          "max": 670
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Guiding_Star"
+    },
+    "1020710058": {
+      "id": "1020710058",
+      "title": "Meadow Explorer",
+      "variantIds": [
+        1020710058,
+        1022710058,
+        1023710058
+      ],
+      "rarity": 4,
+      "categoryId": 3,
+      "scores": {
+        "Elegant": {
+          "base": 13,
+          "max": 81
+        },
+        "Fresh": {
+          "base": 105,
+          "max": 651
+        },
+        "Sweet": {
+          "base": 16,
+          "max": 100
+        },
+        "Sexy": {
+          "base": 18,
+          "max": 112
+        },
+        "Cool": {
+          "base": 50,
+          "max": 310
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Meadow_Explorer"
+    },
+    "1020710084": {
+      "id": "1020710084",
+      "title": "Kitty Reverie",
+      "variantIds": [
+        1020710084,
+        1022710084,
+        1023710084
+      ],
+      "rarity": 4,
+      "categoryId": 3,
+      "scores": {
+        "Elegant": {
+          "base": 97,
+          "max": 602
+        },
+        "Fresh": {
+          "base": 18,
+          "max": 112
+        },
+        "Sweet": {
+          "base": 18,
+          "max": 112
+        },
+        "Sexy": {
+          "base": 51,
+          "max": 317
+        },
+        "Cool": {
+          "base": 17,
+          "max": 106
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Kitty_Reverie"
+    },
+    "1020710092": {
+      "id": "1020710092",
+      "title": "Intermission",
+      "variantIds": [
+        1020710092,
+        1022710092,
+        1023710092
+      ],
+      "rarity": 4,
+      "categoryId": 3,
+      "scores": {
+        "Elegant": {
+          "base": 53,
+          "max": 329
+        },
+        "Fresh": {
+          "base": 18,
+          "max": 112
+        },
+        "Sweet": {
+          "base": 103,
+          "max": 639
+        },
+        "Sexy": {
+          "base": 18,
+          "max": 112
+        },
+        "Cool": {
+          "base": 10,
+          "max": 62
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Intermission"
+    },
+    "1020720056": {
+      "id": "1020720056",
+      "title": "Drifting Sharkfin",
+      "variantIds": [
+        1020720056,
+        1022720056,
+        1023720056
+      ],
+      "rarity": 4,
+      "categoryId": 4,
+      "scores": {
+        "Elegant": {
+          "base": 16,
+          "max": 100
+        },
+        "Fresh": {
+          "base": 53,
+          "max": 329
+        },
+        "Sweet": {
+          "base": 16,
+          "max": 100
+        },
+        "Sexy": {
+          "base": 18,
+          "max": 112
+        },
+        "Cool": {
+          "base": 100,
+          "max": 620
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Drifting_Sharkfin"
+    },
+    "1020720058": {
+      "id": "1020720058",
+      "title": "Daisy Goggles",
+      "variantIds": [
+        1020720058,
+        1022720058,
+        1023720058
+      ],
+      "rarity": 4,
+      "categoryId": 4,
+      "scores": {
+        "Elegant": {
+          "base": 12,
+          "max": 75
+        },
+        "Fresh": {
+          "base": 103,
+          "max": 639
+        },
+        "Sweet": {
+          "base": 19,
+          "max": 118
+        },
+        "Sexy": {
+          "base": 17,
+          "max": 106
+        },
+        "Cool": {
+          "base": 52,
+          "max": 323
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Daisy_Goggles"
+    },
+    "1020720084": {
+      "id": "1020720084",
+      "title": "Veiled Tea Party",
+      "variantIds": [
+        1020720084,
+        1022720084,
+        1023720084
+      ],
+      "rarity": 4,
+      "categoryId": 4,
+      "scores": {
+        "Elegant": {
+          "base": 109,
+          "max": 676
+        },
+        "Fresh": {
+          "base": 12,
+          "max": 75
+        },
+        "Sweet": {
+          "base": 11,
+          "max": 69
+        },
+        "Sexy": {
+          "base": 56,
+          "max": 348
+        },
+        "Cool": {
+          "base": 14,
+          "max": 87
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Veiled_Tea_Party"
+    },
+    "1020720092": {
+      "id": "1020720092",
+      "title": "Sleepless Night",
+      "variantIds": [
+        1020720092,
+        1022720092,
+        1023720092
+      ],
+      "rarity": 4,
+      "categoryId": 4,
+      "scores": {
+        "Elegant": {
+          "base": 53,
+          "max": 329
+        },
+        "Fresh": {
+          "base": 15,
+          "max": 93
+        },
+        "Sweet": {
+          "base": 106,
+          "max": 658
+        },
+        "Sexy": {
+          "base": 19,
+          "max": 118
+        },
+        "Cool": {
+          "base": 10,
+          "max": 62
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Sleepless_Night"
+    },
+    "1020730092": {
+      "id": "1020730092",
+      "title": "Bibcoon Pompoms",
+      "variantIds": [
+        1020730092,
+        1022730092,
+        1023730092
+      ],
+      "rarity": 4,
+      "categoryId": 5,
+      "scores": {
+        "Elegant": {
+          "base": 50,
+          "max": 310
+        },
+        "Fresh": {
+          "base": 17,
+          "max": 106
+        },
+        "Sweet": {
+          "base": 105,
+          "max": 651
+        },
+        "Sexy": {
+          "base": 18,
+          "max": 112
+        },
+        "Cool": {
+          "base": 13,
+          "max": 81
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Bibcoon_Pompoms"
+    },
+    "1020750092": {
+      "id": "1020750092",
+      "title": "Unfulfilled Wish",
+      "variantIds": [
+        1020750092,
+        1022750092,
+        1023750092
+      ],
+      "rarity": 4,
+      "categoryId": 16,
+      "scores": {
+        "Elegant": {
+          "base": 51,
+          "max": 317
+        },
+        "Fresh": {
+          "base": 11,
+          "max": 69
+        },
+        "Sweet": {
+          "base": 108,
+          "max": 670
+        },
+        "Sexy": {
+          "base": 13,
+          "max": 81
+        },
+        "Cool": {
+          "base": 19,
+          "max": 118
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Unfulfilled_Wish"
+    },
+    "1020770056": {
+      "id": "1020770056",
+      "title": "Deep Sea Adventure",
+      "variantIds": [
+        1020770056,
+        1022770056,
+        1023770056
+      ],
+      "rarity": 4,
+      "categoryId": 12,
+      "scores": {
+        "Elegant": {
+          "base": 17,
+          "max": 106
+        },
+        "Fresh": {
+          "base": 51,
+          "max": 317
+        },
+        "Sweet": {
+          "base": 15,
+          "max": 93
+        },
+        "Sexy": {
+          "base": 13,
+          "max": 81
+        },
+        "Cool": {
+          "base": 107,
+          "max": 664
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Deep_Sea_Adventure"
+    },
+    "1020770058": {
+      "id": "1020770058",
+      "title": "Clover's Touch",
+      "variantIds": [
+        1020770058,
+        1022770058,
+        1023770058
+      ],
+      "rarity": 4,
+      "categoryId": 12,
+      "scores": {
+        "Elegant": {
+          "base": 19,
+          "max": 118
+        },
+        "Fresh": {
+          "base": 107,
+          "max": 664
+        },
+        "Sweet": {
+          "base": 12,
+          "max": 75
+        },
+        "Sexy": {
+          "base": 13,
+          "max": 81
+        },
+        "Cool": {
+          "base": 51,
+          "max": 317
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Clover's_Touch"
+    },
+    "1020770084": {
+      "id": "1020770084",
+      "title": "Thoughtful Care",
+      "variantIds": [
+        1020770084,
+        1022770084,
+        1023770084
+      ],
+      "rarity": 4,
+      "categoryId": 12,
+      "scores": {
+        "Elegant": {
+          "base": 109,
+          "max": 676
+        },
+        "Fresh": {
+          "base": 13,
+          "max": 81
+        },
+        "Sweet": {
+          "base": 12,
+          "max": 75
+        },
+        "Sexy": {
+          "base": 54,
+          "max": 335
+        },
+        "Cool": {
+          "base": 14,
+          "max": 87
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Thoughtful_Care"
+    },
+    "1020900058": {
+      "id": "1020900058",
+      "title": "Forest Adventures",
+      "variantIds": [
+        1020900058,
+        1022900058,
+        1023900058
+      ],
+      "rarity": 4,
+      "categoryId": 8,
+      "scores": {
+        "Elegant": {
+          "base": 112,
+          "max": 695
+        },
+        "Fresh": {
+          "base": 698,
+          "max": 4328
+        },
+        "Sweet": {
+          "base": 117,
+          "max": 726
+        },
+        "Sexy": {
+          "base": 91,
+          "max": 565
+        },
+        "Cool": {
+          "base": 332,
+          "max": 2059
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Forest_Adventures"
+    },
+    "1020900084": {
+      "id": "1020900084",
+      "title": "Gentle Meowmur",
+      "variantIds": [
+        1020900084,
+        1022900084,
+        1023900084
+      ],
+      "rarity": 4,
+      "categoryId": 8,
+      "scores": {
+        "Elegant": {
+          "base": 707,
+          "max": 4384
+        },
+        "Fresh": {
+          "base": 69,
+          "max": 428
+        },
+        "Sweet": {
+          "base": 84,
+          "max": 521
+        },
+        "Sexy": {
+          "base": 363,
+          "max": 2251
+        },
+        "Cool": {
+          "base": 126,
+          "max": 782
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Gentle_Meowmur"
+    },
+    "1020900092": {
+      "id": "1020900092",
+      "title": "Chuckle Trainee",
+      "variantIds": [
+        1020900092,
+        1022900092,
+        1023900092
+      ],
+      "rarity": 4,
+      "categoryId": 8,
+      "scores": {
+        "Elegant": {
+          "base": 350,
+          "max": 2170
+        },
+        "Fresh": {
+          "base": 115,
+          "max": 713
+        },
+        "Sweet": {
+          "base": 711,
+          "max": 4409
+        },
+        "Sexy": {
+          "base": 76,
+          "max": 472
+        },
+        "Cool": {
+          "base": 98,
+          "max": 608
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Chuckle_Trainee"
+    },
+    "1020920058": {
+      "id": "1020920058",
+      "title": "Verdant Reverie",
+      "variantIds": [
+        1020920058,
+        1022920058,
+        1023920058
+      ],
+      "rarity": 4,
+      "categoryId": 13,
+      "scores": {
+        "Elegant": {
+          "base": 12,
+          "max": 75
+        },
+        "Fresh": {
+          "base": 106,
+          "max": 658
+        },
+        "Sweet": {
+          "base": 13,
+          "max": 81
+        },
+        "Sexy": {
+          "base": 15,
+          "max": 93
+        },
+        "Cool": {
+          "base": 57,
+          "max": 354
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Verdant_Reverie"
+    },
+    "1020930084": {
+      "id": "1020930084",
+      "title": "Meowie Badge",
+      "variantIds": [
+        1020930084,
+        1022930084,
+        1023930084
+      ],
+      "rarity": 4,
+      "categoryId": 9,
+      "scores": {
+        "Elegant": {
+          "base": 107,
+          "max": 664
+        },
+        "Fresh": {
+          "base": 17,
+          "max": 106
+        },
+        "Sweet": {
+          "base": 14,
+          "max": 87
+        },
+        "Sexy": {
+          "base": 54,
+          "max": 335
+        },
+        "Cool": {
+          "base": 11,
+          "max": 69
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Meowie_Badge"
+    },
+    "1020940056": {
+      "id": "1020940056",
+      "title": "Whispering Breeze",
+      "variantIds": [
+        1020940056,
+        1022940056,
+        1023940056
+      ],
+      "rarity": 4,
+      "categoryId": 18,
+      "scores": {
+        "Elegant": {
+          "base": 14,
+          "max": 87
+        },
+        "Fresh": {
+          "base": 51,
+          "max": 317
+        },
+        "Sweet": {
+          "base": 17,
+          "max": 106
+        },
+        "Sexy": {
+          "base": 18,
+          "max": 112
+        },
+        "Cool": {
+          "base": 103,
+          "max": 639
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Whispering_Breeze"
+    },
+    "1020940058": {
+      "id": "1020940058",
+      "title": "Applebug's Chirp",
+      "variantIds": [
+        1020940058,
+        1022940058,
+        1023940058
+      ],
+      "rarity": 4,
+      "categoryId": 18,
+      "scores": {
+        "Elegant": {
+          "base": 11,
+          "max": 69
+        },
+        "Fresh": {
+          "base": 106,
+          "max": 658
+        },
+        "Sweet": {
+          "base": 14,
+          "max": 87
+        },
+        "Sexy": {
+          "base": 18,
+          "max": 112
+        },
+        "Cool": {
+          "base": 54,
+          "max": 335
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Applebug's_Chirp"
+    },
+    "1020100107": {
+      "id": "1020100107",
+      "title": "Radiant Sparkle",
+      "variantIds": [
+        1020100107,
+        1022100107,
+        1023100107
+      ],
+      "rarity": 4,
+      "categoryId": 0,
+      "scores": {
+        "Elegant": {
+          "base": 61,
+          "max": 379
+        },
+        "Fresh": {
+          "base": 72,
+          "max": 447
+        },
+        "Sweet": {
+          "base": 54,
+          "max": 335
+        },
+        "Sexy": {
+          "base": 542,
+          "max": 3361
+        },
+        "Cool": {
+          "base": 81,
+          "max": 503
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Radiant_Sparkle"
+    },
+    "1020100153": {
+      "id": "1020100153",
+      "title": "Silver Braids",
+      "variantIds": [
+        1020100153,
+        1022100153,
+        1023100153
+      ],
+      "rarity": 4,
+      "categoryId": 0,
+      "scores": {
+        "Elegant": {
+          "base": 55,
+          "max": 341
+        },
+        "Fresh": {
+          "base": 224,
+          "max": 1389
+        },
+        "Sweet": {
+          "base": 55,
+          "max": 341
+        },
+        "Sexy": {
+          "base": 43,
+          "max": 267
+        },
+        "Cool": {
+          "base": 434,
+          "max": 2691
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Silver_Braids"
+    },
+    "1020100163": {
+      "id": "1020100163",
+      "title": "Wavering Lights",
+      "variantIds": [
+        1020100163,
+        1022100163,
+        1023100163
+      ],
+      "rarity": 4,
+      "categoryId": 0,
+      "scores": {
+        "Elegant": {
+          "base": 51,
+          "max": 317
+        },
+        "Fresh": {
+          "base": 59,
+          "max": 366
+        },
+        "Sweet": {
+          "base": 209,
+          "max": 1296
+        },
+        "Sexy": {
+          "base": 63,
+          "max": 391
+        },
+        "Cool": {
+          "base": 428,
+          "max": 2654
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Wavering_Lights"
+    },
+    "1020100164": {
+      "id": "1020100164",
+      "title": "Painting Blossoms",
+      "variantIds": [
+        1020100164,
+        1022100164,
+        1023100164
+      ],
+      "rarity": 4,
+      "categoryId": 0,
+      "scores": {
+        "Elegant": {
+          "base": 73,
+          "max": 453
+        },
+        "Fresh": {
+          "base": 425,
+          "max": 2635
+        },
+        "Sweet": {
+          "base": 224,
+          "max": 1389
+        },
+        "Sexy": {
+          "base": 45,
+          "max": 279
+        },
+        "Cool": {
+          "base": 44,
+          "max": 273
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Painting_Blossoms"
+    },
+    "1020200107": {
+      "id": "1020200107",
+      "title": "Soft White",
+      "variantIds": [
+        1020200107,
+        1022200107,
+        1023200107
+      ],
+      "rarity": 4,
+      "categoryId": 1,
+      "scores": {
+        "Elegant": {
+          "base": 27,
+          "max": 168
+        },
+        "Fresh": {
+          "base": 30,
+          "max": 186
+        },
+        "Sweet": {
+          "base": 23,
+          "max": 143
+        },
+        "Sexy": {
+          "base": 218,
+          "max": 1352
+        },
+        "Cool": {
+          "base": 39,
+          "max": 242
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Soft_White"
+    },
+    "1020200153": {
+      "id": "1020200153",
+      "title": "Water Master",
+      "variantIds": [
+        1020200153,
+        1022200153,
+        1023200153
+      ],
+      "rarity": 4,
+      "categoryId": 1,
+      "scores": {
+        "Elegant": {
+          "base": 17,
+          "max": 106
+        },
+        "Fresh": {
+          "base": 92,
+          "max": 571
+        },
+        "Sweet": {
+          "base": 29,
+          "max": 180
+        },
+        "Sexy": {
+          "base": 22,
+          "max": 137
+        },
+        "Cool": {
+          "base": 178,
+          "max": 1104
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Water_Master"
+    },
+    "1020200163": {
+      "id": "1020200163",
+      "title": "Tide of Memories",
+      "variantIds": [
+        1020200163,
+        1022200163,
+        1023200163
+      ],
+      "rarity": 4,
+      "categoryId": 1,
+      "scores": {
+        "Elegant": {
+          "base": 28,
+          "max": 174
+        },
+        "Fresh": {
+          "base": 32,
+          "max": 199
+        },
+        "Sweet": {
+          "base": 87,
+          "max": 540
+        },
+        "Sexy": {
+          "base": 17,
+          "max": 106
+        },
+        "Cool": {
+          "base": 174,
+          "max": 1079
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Tide_of_Memories"
+    },
+    "1020200164": {
+      "id": "1020200164",
+      "title": "Imaginative Painting",
+      "variantIds": [
+        1020200164,
+        1022200164,
+        1023200164
+      ],
+      "rarity": 4,
+      "categoryId": 1,
+      "scores": {
+        "Elegant": {
+          "base": 33,
+          "max": 205
+        },
+        "Fresh": {
+          "base": 174,
+          "max": 1079
+        },
+        "Sweet": {
+          "base": 88,
+          "max": 546
+        },
+        "Sexy": {
+          "base": 22,
+          "max": 137
+        },
+        "Cool": {
+          "base": 22,
+          "max": 137
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Imaginative_Painting"
+    },
+    "1020300153": {
+      "id": "1020300153",
+      "title": "Endless Power",
+      "variantIds": [
+        1020300153,
+        1022300153,
+        1023300153
+      ],
+      "rarity": 4,
+      "categoryId": 15,
+      "scores": {
+        "Elegant": {
+          "base": 61,
+          "max": 379
+        },
+        "Fresh": {
+          "base": 179,
+          "max": 1110
+        },
+        "Sweet": {
+          "base": 51,
+          "max": 317
+        },
+        "Sexy": {
+          "base": 37,
+          "max": 230
+        },
+        "Cool": {
+          "base": 347,
+          "max": 2152
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Endless_Power"
+    },
+    "1020300163": {
+      "id": "1020300163",
+      "title": "Delayed Joy",
+      "variantIds": [
+        1020300163,
+        1022300163,
+        1023300163
+      ],
+      "rarity": 4,
+      "categoryId": 15,
+      "scores": {
+        "Elegant": {
+          "base": 34,
+          "max": 211
+        },
+        "Fresh": {
+          "base": 61,
+          "max": 379
+        },
+        "Sweet": {
+          "base": 169,
+          "max": 1048
+        },
+        "Sexy": {
+          "base": 64,
+          "max": 397
+        },
+        "Cool": {
+          "base": 347,
+          "max": 2152
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Delayed_Joy"
+    },
+    "1020300164": {
+      "id": "1020300164",
+      "title": "Splashed Ink",
+      "variantIds": [
+        1020300164,
+        1022300164,
+        1023300164
+      ],
+      "rarity": 4,
+      "categoryId": 15,
+      "scores": {
+        "Elegant": {
+          "base": 43,
+          "max": 267
+        },
+        "Fresh": {
+          "base": 346,
+          "max": 2146
+        },
+        "Sweet": {
+          "base": 167,
+          "max": 1036
+        },
+        "Sexy": {
+          "base": 55,
+          "max": 341
+        },
+        "Cool": {
+          "base": 64,
+          "max": 397
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Splashed_Ink"
+    },
+    "1020410153": {
+      "id": "1020410153",
+      "title": "Agile Figure",
+      "variantIds": [
+        1020410153,
+        1022410153,
+        1023410153
+      ],
+      "rarity": 4,
+      "categoryId": 19,
+      "scores": {
+        "Elegant": {
+          "base": 65,
+          "max": 403
+        },
+        "Fresh": {
+          "base": 179,
+          "max": 1110
+        },
+        "Sweet": {
+          "base": 35,
+          "max": 217
+        },
+        "Sexy": {
+          "base": 52,
+          "max": 323
+        },
+        "Cool": {
+          "base": 344,
+          "max": 2133
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Agile_Figure"
+    },
+    "1020410163": {
+      "id": "1020410163",
+      "title": "Echo of Life",
+      "variantIds": [
+        1020410163,
+        1022410163,
+        1023410163
+      ],
+      "rarity": 4,
+      "categoryId": 19,
+      "scores": {
+        "Elegant": {
+          "base": 36,
+          "max": 224
+        },
+        "Fresh": {
+          "base": 49,
+          "max": 304
+        },
+        "Sweet": {
+          "base": 184,
+          "max": 1141
+        },
+        "Sexy": {
+          "base": 34,
+          "max": 211
+        },
+        "Cool": {
+          "base": 372,
+          "max": 2307
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Echo_of_Life"
+    },
+    "1020410164": {
+      "id": "1020410164",
+      "title": "Stained Palette",
+      "variantIds": [
+        1020410164,
+        1022410164,
+        1023410164
+      ],
+      "rarity": 4,
+      "categoryId": 19,
+      "scores": {
+        "Elegant": {
+          "base": 51,
+          "max": 317
+        },
+        "Fresh": {
+          "base": 337,
+          "max": 2090
+        },
+        "Sweet": {
+          "base": 174,
+          "max": 1079
+        },
+        "Sexy": {
+          "base": 51,
+          "max": 317
+        },
+        "Cool": {
+          "base": 61,
+          "max": 379
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Stained_Palette"
+    },
+    "1020500107": {
+      "id": "1020500107",
+      "title": "Crystal Bubbles",
+      "variantIds": [
+        1020500107,
+        1022500107,
+        1023500107
+      ],
+      "rarity": 4,
+      "categoryId": 11,
+      "scores": {
+        "Elegant": {
+          "base": 28,
+          "max": 174
+        },
+        "Fresh": {
+          "base": 19,
+          "max": 118
+        },
+        "Sweet": {
+          "base": 26,
+          "max": 162
+        },
+        "Sexy": {
+          "base": 168,
+          "max": 1042
+        },
+        "Cool": {
+          "base": 29,
+          "max": 180
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Crystal_Bubbles"
+    },
+    "1020500153": {
+      "id": "1020500153",
+      "title": "Froggy Leap",
+      "variantIds": [
+        1020500153,
+        1022500153,
+        1023500153
+      ],
+      "rarity": 4,
+      "categoryId": 11,
+      "scores": {
+        "Elegant": {
+          "base": 19,
+          "max": 118
+        },
+        "Fresh": {
+          "base": 69,
+          "max": 428
+        },
+        "Sweet": {
+          "base": 20,
+          "max": 124
+        },
+        "Sexy": {
+          "base": 21,
+          "max": 131
+        },
+        "Cool": {
+          "base": 141,
+          "max": 875
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Froggy_Leap"
+    },
+    "1020500163": {
+      "id": "1020500163",
+      "title": "Fresh Sparks",
+      "variantIds": [
+        1020500163,
+        1022500163,
+        1023500163
+      ],
+      "rarity": 4,
+      "categoryId": 11,
+      "scores": {
+        "Elegant": {
+          "base": 19,
+          "max": 118
+        },
+        "Fresh": {
+          "base": 21,
+          "max": 131
+        },
+        "Sweet": {
+          "base": 71,
+          "max": 441
+        },
+        "Sexy": {
+          "base": 25,
+          "max": 155
+        },
+        "Cool": {
+          "base": 133,
+          "max": 825
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Fresh_Sparks"
+    },
+    "1020500164": {
+      "id": "1020500164",
+      "title": "New Colors",
+      "variantIds": [
+        1020500164,
+        1022500164,
+        1023500164
+      ],
+      "rarity": 4,
+      "categoryId": 11,
+      "scores": {
+        "Elegant": {
+          "base": 23,
+          "max": 143
+        },
+        "Fresh": {
+          "base": 138,
+          "max": 856
+        },
+        "Sweet": {
+          "base": 67,
+          "max": 416
+        },
+        "Sexy": {
+          "base": 23,
+          "max": 143
+        },
+        "Cool": {
+          "base": 19,
+          "max": 118
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/New_Colors"
+    },
+    "1020600107": {
+      "id": "1020600107",
+      "title": "Danger Ahead",
+      "variantIds": [
+        1020600107,
+        1022600107,
+        1023600107
+      ],
+      "rarity": 4,
+      "categoryId": 2,
+      "scores": {
+        "Elegant": {
+          "base": 41,
+          "max": 255
+        },
+        "Fresh": {
+          "base": 44,
+          "max": 273
+        },
+        "Sweet": {
+          "base": 27,
+          "max": 168
+        },
+        "Sexy": {
+          "base": 266,
+          "max": 1650
+        },
+        "Cool": {
+          "base": 27,
+          "max": 168
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Danger_Ahead"
+    },
+    "1020600153": {
+      "id": "1020600153",
+      "title": "Aqua Stride",
+      "variantIds": [
+        1020600153,
+        1022600153,
+        1023600153
+      ],
+      "rarity": 4,
+      "categoryId": 2,
+      "scores": {
+        "Elegant": {
+          "base": 38,
+          "max": 236
+        },
+        "Fresh": {
+          "base": 105,
+          "max": 651
+        },
+        "Sweet": {
+          "base": 26,
+          "max": 162
+        },
+        "Sexy": {
+          "base": 31,
+          "max": 193
+        },
+        "Cool": {
+          "base": 206,
+          "max": 1278
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Aqua_Stride"
+    },
+    "1020600163": {
+      "id": "1020600163",
+      "title": "Twilight Homeward",
+      "variantIds": [
+        1020600163,
+        1022600163,
+        1023600163
+      ],
+      "rarity": 4,
+      "categoryId": 2,
+      "scores": {
+        "Elegant": {
+          "base": 23,
+          "max": 143
+        },
+        "Fresh": {
+          "base": 35,
+          "max": 217
+        },
+        "Sweet": {
+          "base": 106,
+          "max": 658
+        },
+        "Sexy": {
+          "base": 34,
+          "max": 211
+        },
+        "Cool": {
+          "base": 207,
+          "max": 1284
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Twilight_Homeward"
+    },
+    "1020600164": {
+      "id": "1020600164",
+      "title": "Trace of the Pen",
+      "variantIds": [
+        1020600164,
+        1022600164,
+        1023600164
+      ],
+      "rarity": 4,
+      "categoryId": 2,
+      "scores": {
+        "Elegant": {
+          "base": 23,
+          "max": 143
+        },
+        "Fresh": {
+          "base": 206,
+          "max": 1278
+        },
+        "Sweet": {
+          "base": 102,
+          "max": 633
+        },
+        "Sexy": {
+          "base": 35,
+          "max": 217
+        },
+        "Cool": {
+          "base": 38,
+          "max": 236
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Trace_of_the_Pen"
+    },
+    "1020720153": {
+      "id": "1020720153",
+      "title": "Froggy Hat",
+      "variantIds": [
+        1020720153,
+        1022720153,
+        1023720153
+      ],
+      "rarity": 4,
+      "categoryId": 4,
+      "scores": {
+        "Elegant": {
+          "base": 18,
+          "max": 112
+        },
+        "Fresh": {
+          "base": 52,
+          "max": 323
+        },
+        "Sweet": {
+          "base": 13,
+          "max": 81
+        },
+        "Sexy": {
+          "base": 16,
+          "max": 100
+        },
+        "Cool": {
+          "base": 104,
+          "max": 645
+        }
+      },
+      "source": "independent",
+      "url": "https://infinitynikki.wiki/Froggy_Hat"
     }
   }
 }
